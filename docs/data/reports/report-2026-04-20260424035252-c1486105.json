@@ -1,5 +1,5 @@
 {
-  "id": "chzzk-merge-log-임재천-2026-04-20260424-020435.json",
+  "id": "chzzk-merge-log-임재천-2026-04-20260424-035252.json",
   "label": "2026-04",
   "title": "임재천 2026-04 채팅 리포트",
   "subtitle": "2026-04-01 ~ 2026-04-24",
@@ -10,11 +10,27 @@
   },
   "topWords": [
     {
-      "token": "곤듀+곤듀가 외 1개",
+      "token": "곤듀+곤듀가 외 2개",
       "displayToken": "곤듀",
-      "tokenTitle": "곤듀+곤듀가+곤듀를",
-      "count": 2640,
-      "ratio": 2.183785393453607,
+      "tokenTitle": "곤듀+곤듀가+곤듀를+곤듀님",
+      "count": 2674,
+      "ratio": 2.2119099023086912,
+      "imageUrl": ""
+    },
+    {
+      "token": "재하+재하재하 외 3개",
+      "displayToken": "재하",
+      "tokenTitle": "재하+재하재하+쟈쟈+쟈쟈쟈+쟈쟈쟈쟈",
+      "count": 657,
+      "ratio": 0.543464774052659,
+      "imageUrl": ""
+    },
+    {
+      "token": "ㅇㅉㄴㅇ+이짜나요",
+      "displayToken": "ㅇㅉㄴㅇ",
+      "tokenTitle": "ㅇㅉㄴㅇ+이짜나요",
+      "count": 639,
+      "ratio": 0.5285753281882026,
       "imageUrl": ""
     },
     {
@@ -22,23 +38,15 @@
       "displayToken": "임재천",
       "tokenTitle": "임재천+임재천님+재천+재천님+재천이",
       "count": 570,
-      "ratio": 0.47149911904111963,
+      "ratio": 0.47149911904111974,
       "imageUrl": ""
     },
     {
-      "token": "ㅇㅉㄴㅇ",
-      "displayToken": "ㅇㅉㄴㅇ",
-      "tokenTitle": "ㅇㅉㄴㅇ",
-      "count": 552,
-      "ratio": 0.4566096731766633,
-      "imageUrl": ""
-    },
-    {
-      "token": "재하+재하재하 외 1개",
-      "displayToken": "재하",
-      "tokenTitle": "재하+재하재하+쟈쟈",
-      "count": 548,
-      "ratio": 0.4533009074290063,
+      "token": "재첩",
+      "displayToken": "재첩",
+      "tokenTitle": "재첩+재첩이+재첩이들+재첩단",
+      "count": 332,
+      "ratio": 0.2746275570555294,
       "imageUrl": ""
     },
     {
@@ -58,14 +66,6 @@
       "imageUrl": ""
     },
     {
-      "token": "재첩",
-      "displayToken": "재첩",
-      "tokenTitle": "재첩+재첩이+재첩이들",
-      "count": 289,
-      "ratio": 0.2390583252682168,
-      "imageUrl": ""
-    },
-    {
       "token": "ㅔㅔ",
       "displayToken": "ㅔㅔ",
       "tokenTitle": "ㅔㅔ",
@@ -79,6 +79,14 @@
       "tokenTitle": "구독+구독권",
       "count": 252,
       "ratio": 0.20845224210238977,
+      "imageUrl": ""
+    },
+    {
+      "token": "어흐+어흐어흐",
+      "displayToken": "어흐",
+      "tokenTitle": "어흐+어흐어흐",
+      "count": 189,
+      "ratio": 0.15633918157679233,
       "imageUrl": ""
     },
     {
@@ -114,17 +122,17 @@
       "imageUrl": ""
     },
     {
-      "token": "방송",
-      "displayToken": "방송",
-      "tokenTitle": "방송",
-      "count": 140,
-      "ratio": 0.1158068011679943,
+      "token": "촉슈+촉각슈트",
+      "displayToken": "촉슈",
+      "tokenTitle": "촉슈+촉각슈트",
+      "count": 141,
+      "ratio": 0.11663399260490855,
       "imageUrl": ""
     },
     {
-      "token": "어흐",
-      "displayToken": "어흐",
-      "tokenTitle": "어흐",
+      "token": "방송",
+      "displayToken": "방송",
+      "tokenTitle": "방송",
       "count": 140,
       "ratio": 0.1158068011679943,
       "imageUrl": ""
@@ -142,7 +150,7 @@
       "displayToken": "재천냥이",
       "tokenTitle": "재천냥이+재천냥",
       "count": 138,
-      "ratio": 0.11415241829416581,
+      "ratio": 0.11415241829416582,
       "imageUrl": ""
     },
     {
@@ -159,14 +167,6 @@
       "tokenTitle": "치지직",
       "count": 136,
       "ratio": 0.11249803542033733,
-      "imageUrl": ""
-    },
-    {
-      "token": "감사합니다",
-      "displayToken": "감사합니다",
-      "tokenTitle": "감사합니다",
-      "count": 135,
-      "ratio": 0.11167084398342308,
       "imageUrl": ""
     }
   ],
@@ -407,5 +407,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-04-20260424020435-0c39f08f.json"
+  "wordSearchFile": "./data/word-search/search-2026-04-20260424035252-c1486105.json"
 }
