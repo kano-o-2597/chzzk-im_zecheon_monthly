@@ -3360,14 +3360,14 @@
       "rank": 29
     },
     {
-      "displayToken": "재천냥",
-      "token": "재천냥",
-      "tokenTitle": "재천냥+재천냥이",
+      "displayToken": "재천냥이",
+      "token": "재천냥이",
+      "tokenTitle": "재천냥이+재천냥",
       "count": 116,
       "ratio": 0.14003911437332495,
       "aliases": [
-        "재천냥",
-        "재천냥이"
+        "재천냥이",
+        "재천냥"
       ],
       "bucketCounts": {
         "2026-03-31 17:02": 1,

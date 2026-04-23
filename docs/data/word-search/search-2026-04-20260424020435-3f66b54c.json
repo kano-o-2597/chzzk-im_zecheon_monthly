@@ -6141,14 +6141,14 @@
       "rank": 27
     },
     {
-      "displayToken": "재천냥",
-      "token": "재천냥",
-      "tokenTitle": "재천냥+재천냥이",
+      "displayToken": "재천냥이",
+      "token": "재천냥이",
+      "tokenTitle": "재천냥이+재천냥",
       "count": 138,
       "ratio": 0.11415241829416581,
       "aliases": [
-        "재천냥",
-        "재천냥이"
+        "재천냥이",
+        "재천냥"
       ],
       "bucketCounts": {
         "2026-04-23 18:34": 1,

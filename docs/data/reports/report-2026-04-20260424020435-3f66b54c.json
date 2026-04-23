@@ -138,9 +138,9 @@
       "imageUrl": ""
     },
     {
-      "token": "재천냥",
-      "displayToken": "재천냥",
-      "tokenTitle": "재천냥+재천냥이",
+      "token": "재천냥이",
+      "displayToken": "재천냥이",
+      "tokenTitle": "재천냥이+재천냥",
       "count": 138,
       "ratio": 0.11415241829416581,
       "imageUrl": ""
@@ -407,5 +407,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-04-20260424020435-c691c7cd.json"
+  "wordSearchFile": "./data/word-search/search-2026-04-20260424020435-3f66b54c.json"
 }
