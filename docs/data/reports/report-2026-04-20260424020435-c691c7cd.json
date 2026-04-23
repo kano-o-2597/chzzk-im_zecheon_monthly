@@ -18,6 +18,14 @@
       "imageUrl": ""
     },
     {
+      "token": "임재천",
+      "displayToken": "임재천",
+      "tokenTitle": "임재천+임재천님+재천+재천님+재천이",
+      "count": 570,
+      "ratio": 0.47149911904111963,
+      "imageUrl": ""
+    },
+    {
       "token": "ㅇㅉㄴㅇ",
       "displayToken": "ㅇㅉㄴㅇ",
       "tokenTitle": "ㅇㅉㄴㅇ",
@@ -31,14 +39,6 @@
       "tokenTitle": "재하+재하재하+쟈쟈",
       "count": 548,
       "ratio": 0.4533009074290063,
-      "imageUrl": ""
-    },
-    {
-      "token": "오늘",
-      "displayToken": "오늘",
-      "tokenTitle": "오늘",
-      "count": 462,
-      "ratio": 0.38216244385438125,
       "imageUrl": ""
     },
     {
@@ -58,6 +58,14 @@
       "imageUrl": ""
     },
     {
+      "token": "재첩",
+      "displayToken": "재첩",
+      "tokenTitle": "재첩+재첩이+재첩이들",
+      "count": 289,
+      "ratio": 0.2390583252682168,
+      "imageUrl": ""
+    },
+    {
       "token": "ㅔㅔ",
       "displayToken": "ㅔㅔ",
       "tokenTitle": "ㅔㅔ",
@@ -66,11 +74,11 @@
       "imageUrl": ""
     },
     {
-      "token": "뭐야",
-      "displayToken": "뭐야",
-      "tokenTitle": "뭐야",
-      "count": 173,
-      "ratio": 0.1431041185861644,
+      "token": "구독",
+      "displayToken": "구독",
+      "tokenTitle": "구독+구독권",
+      "count": 252,
+      "ratio": 0.20845224210238977,
       "imageUrl": ""
     },
     {
@@ -98,22 +106,6 @@
       "imageUrl": ""
     },
     {
-      "token": "구독",
-      "displayToken": "구독",
-      "tokenTitle": "구독",
-      "count": 150,
-      "ratio": 0.12407871553713676,
-      "imageUrl": ""
-    },
-    {
-      "token": "임재천",
-      "displayToken": "임재천",
-      "tokenTitle": "임재천",
-      "count": 148,
-      "ratio": 0.12242433266330827,
-      "imageUrl": ""
-    },
-    {
       "token": "어우",
       "displayToken": "어우",
       "tokenTitle": "어우",
@@ -138,19 +130,19 @@
       "imageUrl": ""
     },
     {
-      "token": "재천님",
-      "displayToken": "재천님",
-      "tokenTitle": "재천님",
-      "count": 139,
-      "ratio": 0.11497960973108007,
-      "imageUrl": ""
-    },
-    {
       "token": "155+155cm",
       "displayToken": "155",
       "tokenTitle": "155+155cm",
       "count": 138,
       "ratio": 0.11415241829416582,
+      "imageUrl": ""
+    },
+    {
+      "token": "재천냥",
+      "displayToken": "재천냥",
+      "tokenTitle": "재천냥+재천냥이",
+      "count": 138,
+      "ratio": 0.11415241829416581,
       "imageUrl": ""
     },
     {
@@ -162,11 +154,19 @@
       "imageUrl": ""
     },
     {
-      "token": "재천",
-      "displayToken": "재천",
-      "tokenTitle": "재천",
-      "count": 137,
-      "ratio": 0.11332522685725158,
+      "token": "치지직",
+      "displayToken": "치지직",
+      "tokenTitle": "치지직",
+      "count": 136,
+      "ratio": 0.11249803542033733,
+      "imageUrl": ""
+    },
+    {
+      "token": "감사합니다",
+      "displayToken": "감사합니다",
+      "tokenTitle": "감사합니다",
+      "count": 135,
+      "ratio": 0.11167084398342308,
       "imageUrl": ""
     }
   ],
@@ -407,5 +407,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-04-20260424020435.json"
+  "wordSearchFile": "./data/word-search/search-2026-04-20260424020435-c691c7cd.json"
 }
