@@ -23,7 +23,8 @@
           "count": 2674
         }
       ],
-      "imageUrl": "./assets/game/generated/%EA%B3%A4%EB%93%80.svg",
+      "mediaUrl": "./assets/game/generated/%EA%B3%A4%EB%93%80.svg",
+      "mediaKind": "image",
       "rank": 1
     },
     {
@@ -42,7 +43,8 @@
           "count": 570
         }
       ],
-      "imageUrl": "./assets/game/generated/%EC%9E%84%EC%9E%AC%EC%B2%9C.svg",
+      "mediaUrl": "./assets/game/generated/%EC%9E%84%EC%9E%AC%EC%B2%9C.svg",
+      "mediaKind": "image",
       "rank": 2
     },
     {
@@ -61,7 +63,8 @@
           "count": 657
         }
       ],
-      "imageUrl": "./assets/game/generated/%EC%9E%AC%ED%95%98.svg",
+      "mediaUrl": "./assets/game/generated/%EC%9E%AC%ED%95%98.svg",
+      "mediaKind": "image",
       "rank": 3
     },
     {
@@ -80,7 +83,8 @@
           "count": 274
         }
       ],
-      "imageUrl": "./assets/game/generated/%E3%85%94%E3%85%94.svg",
+      "mediaUrl": "./assets/game/generated/%E3%85%94%E3%85%94.svg",
+      "mediaKind": "image",
       "rank": 6
     },
     {
@@ -99,7 +103,8 @@
           "count": 300
         }
       ],
-      "imageUrl": "./assets/game/generated/%EC%9E%AC%EB%B0%94.svg",
+      "mediaUrl": "./assets/game/generated/%EC%9E%AC%EB%B0%94.svg",
+      "mediaKind": "image",
       "rank": 7
     },
     {
@@ -118,7 +123,8 @@
           "count": 639
         }
       ],
-      "imageUrl": "./assets/game/generated/%E3%85%87%E3%85%89%E3%84%B4%E3%85%87.svg",
+      "mediaUrl": "./assets/game/generated/%E3%85%87%E3%85%89%E3%84%B4%E3%85%87.svg",
+      "mediaKind": "image",
       "rank": 4
     },
     {
@@ -137,7 +143,8 @@
           "count": 332
         }
       ],
-      "imageUrl": "./assets/game/generated/%EC%9E%AC%EC%B2%A9.svg",
+      "mediaUrl": "./assets/game/generated/%EC%9E%AC%EC%B2%A9.svg",
+      "mediaKind": "image",
       "rank": 8
     },
     {
@@ -156,7 +163,8 @@
           "count": 252
         }
       ],
-      "imageUrl": "./assets/game/generated/%EA%B5%AC%EB%8F%85.svg",
+      "mediaUrl": "./assets/game/generated/%EA%B5%AC%EB%8F%85.svg",
+      "mediaKind": "image",
       "rank": 11
     },
     {
@@ -175,7 +183,8 @@
           "count": 138
         }
       ],
-      "imageUrl": "./assets/game/generated/155.svg",
+      "mediaUrl": "./assets/game/generated/155.svg",
+      "mediaKind": "image",
       "rank": 12
     },
     {
@@ -194,7 +203,8 @@
           "count": 78
         }
       ],
-      "imageUrl": "./assets/game/generated/%EB%82%98%ED%95%9C%ED%85%8C.svg",
+      "mediaUrl": "./assets/game/generated/%EB%82%98%ED%95%9C%ED%85%8C.svg",
+      "mediaKind": "image",
       "rank": 14
     },
     {
@@ -213,7 +223,8 @@
           "count": 138
         }
       ],
-      "imageUrl": "./assets/game/generated/%EC%9E%AC%EC%B2%9C%EB%83%A5%EC%9D%B4.svg",
+      "mediaUrl": "./assets/game/generated/%EC%9E%AC%EC%B2%9C%EB%83%A5%EC%9D%B4.svg",
+      "mediaKind": "image",
       "rank": 15
     },
     {
@@ -232,7 +243,8 @@
           "count": 154
         }
       ],
-      "imageUrl": "./assets/game/generated/%E3%84%B1%E3%85%87%E3%85%87.svg",
+      "mediaUrl": "./assets/game/generated/%E3%84%B1%E3%85%87%E3%85%87.svg",
+      "mediaKind": "image",
       "rank": 16
     },
     {
@@ -251,7 +263,8 @@
           "count": 137
         }
       ],
-      "imageUrl": "./assets/game/generated/%EB%B9%84%EB%82%9C%EC%96%91%ED%8C%8C.svg",
+      "mediaUrl": "./assets/game/generated/%EB%B9%84%EB%82%9C%EC%96%91%ED%8C%8C.svg",
+      "mediaKind": "image",
       "rank": 17
     },
     {
@@ -270,7 +283,8 @@
           "count": 72
         }
       ],
-      "imageUrl": "./assets/game/generated/%EC%8A%B5%EB%B0%95.svg",
+      "mediaUrl": "./assets/game/generated/%EC%8A%B5%EB%B0%95.svg",
+      "mediaKind": "image",
       "rank": 21
     },
     {
@@ -289,7 +303,8 @@
           "count": 101
         }
       ],
-      "imageUrl": "./assets/game/generated/%E3%84%B9%E3%85%87%E3%85%8B%E3%85%8B.svg",
+      "mediaUrl": "./assets/game/generated/%E3%84%B9%E3%85%87%E3%85%8B%E3%85%8B.svg",
+      "mediaKind": "image",
       "rank": 22
     },
     {
@@ -308,7 +323,8 @@
           "count": 34
         }
       ],
-      "imageUrl": "./assets/game/generated/%EB%94%94%EB%8F%88.svg",
+      "mediaUrl": "./assets/game/generated/%EB%94%94%EB%8F%88.svg",
+      "mediaKind": "image",
       "rank": 25
     },
     {
@@ -327,7 +343,8 @@
           "count": 124
         }
       ],
-      "imageUrl": "./assets/game/generated/%EB%A6%AC%EC%95%A1%EC%85%98.svg",
+      "mediaUrl": "./assets/game/generated/%EB%A6%AC%EC%95%A1%EC%85%98.svg",
+      "mediaKind": "image",
       "rank": 26
     },
     {
@@ -346,7 +363,8 @@
           "count": 67
         }
       ],
-      "imageUrl": "./assets/game/generated/%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8.svg",
+      "mediaUrl": "./assets/game/generated/%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8.svg",
+      "mediaKind": "image",
       "rank": 27
     },
     {
@@ -365,7 +383,8 @@
           "count": 15
         }
       ],
-      "imageUrl": "./assets/game/generated/%EB%AF%B8%EC%95%88%ED%95%98%EB%8B%A4.svg",
+      "mediaUrl": "./assets/game/generated/%EB%AF%B8%EC%95%88%ED%95%98%EB%8B%A4.svg",
+      "mediaKind": "image",
       "rank": 38
     },
     {
@@ -384,7 +403,8 @@
           "count": 86
         }
       ],
-      "imageUrl": "./assets/game/generated/%EC%9E%AC%EC%B2%A9%EA%B5%AD.svg",
+      "mediaUrl": "./assets/game/generated/%EC%9E%AC%EC%B2%A9%EA%B5%AD.svg",
+      "mediaKind": "image",
       "rank": 39
     },
     {
@@ -403,7 +423,8 @@
           "count": 88
         }
       ],
-      "imageUrl": "./assets/game/generated/%EC%B9%98%EC%A6%88.svg",
+      "mediaUrl": "./assets/game/generated/%EC%B9%98%EC%A6%88.svg",
+      "mediaKind": "image",
       "rank": 45
     },
     {
@@ -422,7 +443,8 @@
           "count": 25
         }
       ],
-      "imageUrl": "./assets/game/generated/%EB%94%94%EC%A7%84%EB%8B%A4.svg",
+      "mediaUrl": "./assets/game/generated/%EB%94%94%EC%A7%84%EB%8B%A4.svg",
+      "mediaKind": "image",
       "rank": 46
     },
     {
@@ -441,7 +463,8 @@
           "count": 20
         }
       ],
-      "imageUrl": "./assets/game/generated/%E3%84%B9%E3%85%87%EC%9D%B4%EA%B0%80.svg",
+      "mediaUrl": "./assets/game/generated/%E3%84%B9%E3%85%87%EC%9D%B4%EA%B0%80.svg",
+      "mediaKind": "image",
       "rank": 47
     },
     {
@@ -460,7 +483,8 @@
           "count": 70
         }
       ],
-      "imageUrl": "./assets/game/generated/%EB%B0%A9%EC%A2%85%EB%BD%80%EB%BD%80.svg",
+      "mediaUrl": "./assets/game/generated/%EB%B0%A9%EC%A2%85%EB%BD%80%EB%BD%80.svg",
+      "mediaKind": "image",
       "rank": 48
     },
     {
@@ -479,7 +503,8 @@
           "count": 94
         }
       ],
-      "imageUrl": "./assets/game/generated/%EB%AA%85%EC%A1%B0.svg",
+      "mediaUrl": "./assets/game/generated/%EB%AA%85%EC%A1%B0.svg",
+      "mediaKind": "image",
       "rank": 58
     },
     {
@@ -498,7 +523,8 @@
           "count": 59
         }
       ],
-      "imageUrl": "./assets/game/generated/%EB%B6%95%EC%8A%A4.svg",
+      "mediaUrl": "./assets/game/generated/%EB%B6%95%EC%8A%A4.svg",
+      "mediaKind": "image",
       "rank": 101
     },
     {
@@ -513,7 +539,8 @@
           "count": 51
         }
       ],
-      "imageUrl": "./assets/game/generated/%EB%A0%88%EB%AF%B8.svg",
+      "mediaUrl": "./assets/game/generated/%EB%A0%88%EB%AF%B8.svg",
+      "mediaKind": "image",
       "rank": 291
     },
     {
@@ -528,7 +555,8 @@
           "count": 52
         }
       ],
-      "imageUrl": "./assets/game/generated/%EC%9D%B4%ED%99%98.svg",
+      "mediaUrl": "./assets/game/generated/%EC%9D%B4%ED%99%98.svg",
+      "mediaKind": "image",
       "rank": 284
     },
     {
@@ -547,7 +575,8 @@
           "count": 189
         }
       ],
-      "imageUrl": "./assets/game/generated/%EC%96%B4%ED%9D%90.svg",
+      "mediaUrl": "./assets/game/generated/%EC%96%B4%ED%9D%90.svg",
+      "mediaKind": "image",
       "rank": 9
     },
     {
@@ -566,7 +595,8 @@
           "count": 151
         }
       ],
-      "imageUrl": "./assets/game/generated/%EB%85%B8%EB%9E%98.svg",
+      "mediaUrl": "./assets/game/generated/%EB%85%B8%EB%9E%98.svg",
+      "mediaKind": "image",
       "rank": 24
     },
     {
@@ -585,7 +615,8 @@
           "count": 136
         }
       ],
-      "imageUrl": "./assets/game/generated/%EC%B9%98%EC%A7%80%EC%A7%81.svg",
+      "mediaUrl": "./assets/game/generated/%EC%B9%98%EC%A7%80%EC%A7%81.svg",
+      "mediaKind": "image",
       "rank": 10
     },
     {
@@ -604,7 +635,8 @@
           "count": 71
         }
       ],
-      "imageUrl": "./assets/game/generated/%EC%98%81%EB%8F%84.svg",
+      "mediaUrl": "./assets/game/generated/%EC%98%81%EB%8F%84.svg",
+      "mediaKind": "image",
       "rank": 107
     },
     {
@@ -623,7 +655,8 @@
           "count": 64
         }
       ],
-      "imageUrl": "./assets/game/generated/%EC%B9%B4%ED%8E%98.svg",
+      "mediaUrl": "./assets/game/generated/%EC%B9%B4%ED%8E%98.svg",
+      "mediaKind": "image",
       "rank": 68
     },
     {
@@ -642,7 +675,8 @@
           "count": 61
         }
       ],
-      "imageUrl": "./assets/game/generated/%EC%95%A0%EA%B5%90.svg",
+      "mediaUrl": "./assets/game/generated/%EC%95%A0%EA%B5%90.svg",
+      "mediaKind": "image",
       "rank": 125
     },
     {
@@ -661,7 +695,8 @@
           "count": 50
         }
       ],
-      "imageUrl": "./assets/game/generated/%EB%B6%84%EB%82%B4.svg",
+      "mediaUrl": "./assets/game/generated/%EB%B6%84%EB%82%B4.svg",
+      "mediaKind": "image",
       "rank": 96
     },
     {
@@ -680,23 +715,9 @@
           "count": 50
         }
       ],
-      "imageUrl": "./assets/game/generated/%EB%8F%84%ED%8C%8C%EB%AF%BC.svg",
+      "mediaUrl": "./assets/game/generated/%EB%8F%84%ED%8C%8C%EB%AF%BC.svg",
+      "mediaKind": "image",
       "rank": 154
-    },
-    {
-      "id": "정구지",
-      "displayToken": "정구지",
-      "tokenTitle": "정구지",
-      "count": 47,
-      "ratio": 0.024092926931791388,
-      "monthBreakdown": [
-        {
-          "label": "2026.04",
-          "count": 47
-        }
-      ],
-      "imageUrl": "./assets/game/generated/%EC%A0%95%EA%B5%AC%EC%A7%80.svg",
-      "rank": 344
     },
     {
       "id": "굿즈",
@@ -714,7 +735,8 @@
           "count": 44
         }
       ],
-      "imageUrl": "./assets/game/generated/%EA%B5%BF%EC%A6%88.svg",
+      "mediaUrl": "./assets/game/generated/%EA%B5%BF%EC%A6%88.svg",
+      "mediaKind": "image",
       "rank": 338
     },
     {
@@ -729,8 +751,29 @@
           "count": 44
         }
       ],
-      "imageUrl": "./assets/game/generated/%EB%B0%98%EC%BA%A0.svg",
+      "mediaUrl": "./assets/game/generated/%EB%B0%98%EC%BA%A0.svg",
+      "mediaKind": "image",
       "rank": 378
+    },
+    {
+      "id": "뚱녀",
+      "displayToken": "뚱녀",
+      "tokenTitle": "뚱녀",
+      "count": 50,
+      "ratio": 0.025630773331692964,
+      "monthBreakdown": [
+        {
+          "label": "2026.03",
+          "count": 21
+        },
+        {
+          "label": "2026.04",
+          "count": 29
+        }
+      ],
+      "mediaUrl": "./assets/game/generated/%EB%9A%B1%EB%85%80.svg",
+      "mediaKind": "image",
+      "rank": 298
     }
   ]
 }

@@ -335,8 +335,8 @@
   "topMomentClips": [
     {
       "rank": 1,
-      "label": "T1",
-      "title": "곤듀 반캠을 하다",
+      "label": "1",
+      "title": "반?캠합니다",
       "videoUrl": "./assets/video/top1.mp4",
       "date": "2026-04-01",
       "timeLabel": "19:38 - 19:40",
@@ -407,5 +407,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-04-20260424035252-c1486105.json"
+  "wordSearchFile": "./data/word-search/search-2026-04-20260424035252-95b7935f.json"
 }
