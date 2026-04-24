@@ -44,9 +44,9 @@
     {
       "token": "재첩",
       "displayToken": "재첩",
-      "tokenTitle": "재첩+재첩이+재첩이들+재첩단",
-      "count": 332,
-      "ratio": 0.2746275570555294,
+      "tokenTitle": "재첩+재첩이+재첩이들+재첩단+재첩국",
+      "count": 418,
+      "ratio": 0.3457660206301545,
       "imageUrl": ""
     },
     {
@@ -407,5 +407,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-04-20260424035252-4db9a87c.json"
+  "wordSearchFile": "./data/word-search/search-2026-04-20260424035252-c7146b23.json"
 }

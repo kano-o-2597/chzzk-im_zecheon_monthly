@@ -82,6 +82,14 @@
       "imageUrl": ""
     },
     {
+      "token": "재첩",
+      "displayToken": "재첩",
+      "tokenTitle": "재첩+재첩이+재첩이들+재첩단+재첩국",
+      "count": 229,
+      "ratio": 0.27645652751285704,
+      "imageUrl": ""
+    },
+    {
       "token": "디돈",
       "displayToken": "디돈",
       "tokenTitle": "디돈",
@@ -119,14 +127,6 @@
       "tokenTitle": "습박",
       "count": 158,
       "ratio": 0.1907429316464254,
-      "imageUrl": ""
-    },
-    {
-      "token": "재첩",
-      "displayToken": "재첩",
-      "tokenTitle": "재첩+재첩이+재첩이들+재첩단",
-      "count": 156,
-      "ratio": 0.18832846415723012,
       "imageUrl": ""
     },
     {
@@ -407,5 +407,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-03-20260424035159-4db9a87c.json"
+  "wordSearchFile": "./data/word-search/search-2026-03-20260424035159-c7146b23.json"
 }
