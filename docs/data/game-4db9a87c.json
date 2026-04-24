@@ -165,7 +165,7 @@
       ],
       "mediaUrl": "",
       "mediaKind": "image",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "155",
@@ -185,27 +185,27 @@
       ],
       "mediaUrl": "",
       "mediaKind": "image",
-      "rank": 12
+      "rank": 13
     },
     {
-      "id": "나한테",
-      "displayToken": "나한테",
-      "tokenTitle": "나한테",
-      "count": 259,
-      "ratio": 0.13292480766960743,
+      "id": "나한테미안하다",
+      "displayToken": "나한테 미안하다",
+      "tokenTitle": "나한테 미안하다+나한테+미안하다",
+      "count": 428,
+      "ratio": 0.21965952773201539,
       "monthBreakdown": [
         {
           "label": "2026.03",
-          "count": 181
+          "count": 335
         },
         {
           "label": "2026.04",
-          "count": 78
+          "count": 93
         }
       ],
-      "mediaUrl": "",
+      "mediaUrl": "./assets/game/token-9325fcbd20c3.png",
       "mediaKind": "image",
-      "rank": 14
+      "rank": 10
     },
     {
       "id": "재천냥이",
@@ -283,7 +283,7 @@
           "count": 72
         }
       ],
-      "mediaUrl": "",
+      "mediaUrl": "./assets/game/token-2c2a62abf701.gif",
       "mediaKind": "image",
       "rank": 20
     },
@@ -368,26 +368,6 @@
       "rank": 26
     },
     {
-      "id": "미안하다",
-      "displayToken": "미안하다",
-      "tokenTitle": "미안하다",
-      "count": 164,
-      "ratio": 0.08416860408423019,
-      "monthBreakdown": [
-        {
-          "label": "2026.03",
-          "count": 149
-        },
-        {
-          "label": "2026.04",
-          "count": 15
-        }
-      ],
-      "mediaUrl": "./assets/game/token-9325fcbd20c3.png",
-      "mediaKind": "image",
-      "rank": 37
-    },
-    {
       "id": "재첩국",
       "displayToken": "재첩국",
       "tokenTitle": "재첩국",
@@ -405,7 +385,7 @@
       ],
       "mediaUrl": "",
       "mediaKind": "image",
-      "rank": 38
+      "rank": 37
     },
     {
       "id": "치즈",
@@ -425,7 +405,7 @@
       ],
       "mediaUrl": "./assets/game/token-6a1dda5cea2e.jpg",
       "mediaKind": "image",
-      "rank": 44
+      "rank": 43
     },
     {
       "id": "디진다",
@@ -445,7 +425,7 @@
       ],
       "mediaUrl": "./assets/game/token-4293063cc6bc.png",
       "mediaKind": "image",
-      "rank": 45
+      "rank": 44
     },
     {
       "id": "ㄹㅇ이가",
@@ -463,9 +443,9 @@
           "count": 20
         }
       ],
-      "mediaUrl": "",
+      "mediaUrl": "./assets/game/token-cc886012f52f.png",
       "mediaKind": "image",
-      "rank": 46
+      "rank": 45
     },
     {
       "id": "방종뽀뽀",
@@ -485,7 +465,7 @@
       ],
       "mediaUrl": "./assets/game/token-c35fab7f5950.png",
       "mediaKind": "image",
-      "rank": 47
+      "rank": 46
     },
     {
       "id": "명조",
@@ -505,7 +485,7 @@
       ],
       "mediaUrl": "./assets/game/token-16908117d468.jpeg",
       "mediaKind": "image",
-      "rank": 57
+      "rank": 56
     },
     {
       "id": "붕스",
@@ -525,7 +505,7 @@
       ],
       "mediaUrl": "./assets/game/token-06db2f73645b.png",
       "mediaKind": "image",
-      "rank": 100
+      "rank": 99
     },
     {
       "id": "레미",
@@ -541,7 +521,7 @@
       ],
       "mediaUrl": "./assets/game/token-a3cc3c1e1796.png",
       "mediaKind": "image",
-      "rank": 290
+      "rank": 289
     },
     {
       "id": "이환",
@@ -557,7 +537,7 @@
       ],
       "mediaUrl": "",
       "mediaKind": "image",
-      "rank": 283
+      "rank": 282
     },
     {
       "id": "어흐",
@@ -617,7 +597,7 @@
       ],
       "mediaUrl": "./assets/game/token-9fac75db830c.png",
       "mediaKind": "image",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "영도",
@@ -637,7 +617,7 @@
       ],
       "mediaUrl": "./assets/game/token-d666fba29e98.png",
       "mediaKind": "image",
-      "rank": 106
+      "rank": 105
     },
     {
       "id": "카페",
@@ -657,7 +637,7 @@
       ],
       "mediaUrl": "./assets/game/token-a7e2a6e998f2.png",
       "mediaKind": "image",
-      "rank": 67
+      "rank": 66
     },
     {
       "id": "애교",
@@ -677,7 +657,7 @@
       ],
       "mediaUrl": "",
       "mediaKind": "image",
-      "rank": 124
+      "rank": 123
     },
     {
       "id": "분내",
@@ -697,7 +677,7 @@
       ],
       "mediaUrl": "",
       "mediaKind": "image",
-      "rank": 95
+      "rank": 94
     },
     {
       "id": "도파민",
@@ -717,7 +697,7 @@
       ],
       "mediaUrl": "",
       "mediaKind": "image",
-      "rank": 153
+      "rank": 152
     },
     {
       "id": "굿즈",
@@ -735,9 +715,9 @@
           "count": 44
         }
       ],
-      "mediaUrl": "",
+      "mediaUrl": "./assets/game/token-6736012a849c.png",
       "mediaKind": "image",
-      "rank": 337
+      "rank": 336
     },
     {
       "id": "반캠",
@@ -753,7 +733,7 @@
       ],
       "mediaUrl": "",
       "mediaKind": "image",
-      "rank": 377
+      "rank": 376
     },
     {
       "id": "뚱녀",
@@ -773,7 +753,7 @@
       ],
       "mediaUrl": "",
       "mediaKind": "image",
-      "rank": 297
+      "rank": 296
     }
   ]
 }

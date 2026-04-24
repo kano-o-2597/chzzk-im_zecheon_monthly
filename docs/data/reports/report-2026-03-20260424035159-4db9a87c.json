@@ -42,6 +42,14 @@
       "imageUrl": ""
     },
     {
+      "token": "나한테 미안하다",
+      "displayToken": "나한테 미안하다",
+      "tokenTitle": "나한테 미안하다+나한테+미안하다",
+      "count": 335,
+      "ratio": 0.40442330444020563,
+      "imageUrl": ""
+    },
+    {
       "token": "ㅔㅔ",
       "displayToken": "ㅔㅔ",
       "tokenTitle": "ㅔㅔ",
@@ -71,14 +79,6 @@
       "tokenTitle": "재바+재바재바",
       "count": 266,
       "ratio": 0.3211241760629693,
-      "imageUrl": ""
-    },
-    {
-      "token": "나한테",
-      "displayToken": "나한테",
-      "tokenTitle": "나한테",
-      "count": 181,
-      "ratio": 0.21850930777217084,
       "imageUrl": ""
     },
     {
@@ -130,14 +130,6 @@
       "imageUrl": ""
     },
     {
-      "token": "미안하다",
-      "displayToken": "미안하다",
-      "tokenTitle": "미안하다",
-      "count": 149,
-      "ratio": 0.1798778279450467,
-      "imageUrl": ""
-    },
-    {
       "token": "방송",
       "displayToken": "방송",
       "tokenTitle": "방송",
@@ -167,6 +159,14 @@
       "tokenTitle": "ㄹㅇㅋㅋ",
       "count": 125,
       "ratio": 0.1509042180747036,
+      "imageUrl": ""
+    },
+    {
+      "token": "ㄹㅇ이가",
+      "displayToken": "ㄹㅇ이가",
+      "tokenTitle": "ㄹㅇ이가",
+      "count": 123,
+      "ratio": 0.14848975058550837,
       "imageUrl": ""
     }
   ],
@@ -407,5 +407,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-03-20260424035159-44f7dd54.json"
+  "wordSearchFile": "./data/word-search/search-2026-03-20260424035159-4db9a87c.json"
 }
