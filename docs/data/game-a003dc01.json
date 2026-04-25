@@ -183,7 +183,7 @@
           "count": 138
         }
       ],
-      "mediaUrl": "",
+      "mediaUrl": "./assets/game/token-3ff76f0b9e24.png",
       "mediaKind": "image",
       "rank": 13
     },
@@ -263,7 +263,7 @@
           "count": 137
         }
       ],
-      "mediaUrl": "",
+      "mediaUrl": "./assets/game/token-e48a133a5ae0.png",
       "mediaKind": "image",
       "rank": 17
     },
@@ -555,8 +555,8 @@
           "count": 151
         }
       ],
-      "mediaUrl": "",
-      "mediaKind": "image",
+      "mediaUrl": "./assets/game/token-6485b5ca4d98.mp4",
+      "mediaKind": "video",
       "rank": 23
     },
     {
@@ -750,6 +750,26 @@
       "mediaUrl": "./assets/game/token-fc930f07afcd.jpeg",
       "mediaKind": "image",
       "rank": 795
+    },
+    {
+      "id": "매도",
+      "displayToken": "매도",
+      "tokenTitle": "매도",
+      "count": 25,
+      "ratio": 0.012830579890888748,
+      "monthBreakdown": [
+        {
+          "label": "2026.03",
+          "count": 7
+        },
+        {
+          "label": "2026.04",
+          "count": 18
+        }
+      ],
+      "mediaUrl": "./assets/game/token-6938b3cc6798.mp4",
+      "mediaKind": "video",
+      "rank": 820
     }
   ]
 }
