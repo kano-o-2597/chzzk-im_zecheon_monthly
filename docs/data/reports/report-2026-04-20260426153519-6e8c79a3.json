@@ -140,6 +140,14 @@
       "imageUrl": ""
     },
     {
+      "token": "명조",
+      "displayToken": "명조",
+      "tokenTitle": "명조+띵조",
+      "count": 160,
+      "ratio": 0.12441873123998817,
+      "imageUrl": ""
+    },
+    {
       "token": "어우",
       "displayToken": "어우",
       "tokenTitle": "어우",
@@ -199,14 +207,6 @@
       "token": "감사합니다",
       "displayToken": "감사합니다",
       "tokenTitle": "감사합니다",
-      "count": 138,
-      "ratio": 0.1073111556944898,
-      "imageUrl": ""
-    },
-    {
-      "token": "치지직",
-      "displayToken": "치지직",
-      "tokenTitle": "치지직",
       "count": 138,
       "ratio": 0.1073111556944898,
       "imageUrl": ""
@@ -449,5 +449,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-04-20260426153519-945790bc.json"
+  "wordSearchFile": "./data/word-search/search-2026-04-20260426153519-6e8c79a3.json"
 }

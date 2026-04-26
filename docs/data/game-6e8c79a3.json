@@ -83,7 +83,7 @@
           "count": 305
         }
       ],
-      "mediaUrl": "",
+      "mediaUrl": "./assets/game/token-7f787d863c18.png",
       "mediaKind": "image",
       "rank": 7
     },
@@ -243,7 +243,7 @@
           "count": 163
         }
       ],
-      "mediaUrl": "",
+      "mediaUrl": "./assets/game/token-c34c631de006.gif",
       "mediaKind": "image",
       "rank": 16
     },
@@ -448,24 +448,44 @@
       "rank": 45
     },
     {
-      "id": "명조",
-      "displayToken": "명조",
-      "tokenTitle": "명조",
-      "count": 159,
-      "ratio": 0.07862995949815293,
+      "id": "촉슈",
+      "displayToken": "촉슈",
+      "tokenTitle": "촉슈+촉각슈트",
+      "count": 152,
+      "ratio": 0.07516826316804558,
       "monthBreakdown": [
         {
           "label": "2026.03",
-          "count": 32
+          "count": 9
         },
         {
           "label": "2026.04",
-          "count": 127
+          "count": 143
+        }
+      ],
+      "mediaUrl": "",
+      "mediaKind": "image",
+      "rank": 42
+    },
+    {
+      "id": "명조",
+      "displayToken": "명조",
+      "tokenTitle": "명조+띵조",
+      "count": 194,
+      "ratio": 0.09593844114868975,
+      "monthBreakdown": [
+        {
+          "label": "2026.03",
+          "count": 34
+        },
+        {
+          "label": "2026.04",
+          "count": 160
         }
       ],
       "mediaUrl": "./assets/game/token-16908117d468.jpeg",
       "mediaKind": "image",
-      "rank": 37
+      "rank": 28
     },
     {
       "id": "붕스",
@@ -655,7 +675,7 @@
           "count": 50
         }
       ],
-      "mediaUrl": "",
+      "mediaUrl": "./assets/game/token-87fb62229005.png",
       "mediaKind": "image",
       "rank": 96
     },
@@ -749,7 +769,7 @@
       ],
       "mediaUrl": "./assets/game/token-fc930f07afcd.jpeg",
       "mediaKind": "image",
-      "rank": 824
+      "rank": 823
     },
     {
       "id": "매도",
@@ -769,7 +789,7 @@
       ],
       "mediaUrl": "./assets/game/token-6938b3cc6798.mp4",
       "mediaKind": "video",
-      "rank": 852
+      "rank": 851
     },
     {
       "id": "드가자",
@@ -950,6 +970,62 @@
       "mediaUrl": "./assets/game/token-834c7e0fbe11.jpeg",
       "mediaKind": "image",
       "rank": 230
+    },
+    {
+      "id": "오팬무",
+      "displayToken": "오팬무",
+      "tokenTitle": "오팬무",
+      "count": 34,
+      "ratio": 0.016813953603378617,
+      "monthBreakdown": [
+        {
+          "label": "2026.04",
+          "count": 34
+        }
+      ],
+      "mediaUrl": "./assets/game/token-4f635b00528c.mp4",
+      "mediaKind": "video",
+      "rank": 591
+    },
+    {
+      "id": "공방",
+      "displayToken": "공방",
+      "tokenTitle": "공방",
+      "count": 38,
+      "ratio": 0.018792065792011394,
+      "monthBreakdown": [
+        {
+          "label": "2026.03",
+          "count": 3
+        },
+        {
+          "label": "2026.04",
+          "count": 35
+        }
+      ],
+      "mediaUrl": "./assets/game/token-5ef2e842a711.png",
+      "mediaKind": "image",
+      "rank": 497
+    },
+    {
+      "id": "마크",
+      "displayToken": "마크",
+      "tokenTitle": "마크",
+      "count": 48,
+      "ratio": 0.02373734626359334,
+      "monthBreakdown": [
+        {
+          "label": "2026.03",
+          "count": 8
+        },
+        {
+          "label": "2026.04",
+          "count": 40
+        }
+      ],
+      "mediaUrl": "./assets/game/token-820ac81e616a.png",
+      "mediaKind": "image",
+      "rank": 339
     }
   ]
 }
