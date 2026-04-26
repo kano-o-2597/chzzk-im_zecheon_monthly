@@ -10,6 +10,7 @@
   },
   "summaryStory": {
     "issueLabel": "2026.03",
+    "referenceStartDate": "2026-03-27",
     "broadcastDayCount": 4,
     "broadcastDays": [
       "2026-03-27",
@@ -32,7 +33,8 @@
     "topChatter": {
       "nickname": "",
       "anonymousAlias": "쫀득한별빛재첩",
-      "count": 2158
+      "count": 2158,
+      "ratio": 2.94398515729448
     }
   },
   "topWords": [
@@ -434,5 +436,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-03-20260424035159-319a44dd.json"
+  "wordSearchFile": "./data/word-search/search-2026-03-20260424035159-fa6b12f3.json"
 }

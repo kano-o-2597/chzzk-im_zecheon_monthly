@@ -10,6 +10,7 @@
   },
   "summaryStory": {
     "issueLabel": "2026.04",
+    "referenceStartDate": "2026-03-27",
     "broadcastDayCount": 17,
     "broadcastDays": [
       "2026-04-01",
@@ -45,7 +46,8 @@
     "topChatter": {
       "nickname": "",
       "anonymousAlias": "차분한물결재첩",
-      "count": 5361
+      "count": 5361,
+      "ratio": 5.966146210089364
     }
   },
   "topWords": [
@@ -447,5 +449,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-04-20260426153519-319a44dd.json"
+  "wordSearchFile": "./data/word-search/search-2026-04-20260426153519-fa6b12f3.json"
 }

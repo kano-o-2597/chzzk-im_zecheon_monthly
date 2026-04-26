@@ -343,7 +343,7 @@
           "count": 125
         }
       ],
-      "mediaUrl": "",
+      "mediaUrl": "./assets/game/token-42f905366f5c.png",
       "mediaKind": "image",
       "rank": 25
     },
@@ -443,8 +443,8 @@
           "count": 75
         }
       ],
-      "mediaUrl": "./assets/game/token-c35fab7f5950.png",
-      "mediaKind": "image",
+      "mediaUrl": "./assets/game/token-1143f4e4c378.mp4",
+      "mediaKind": "video",
       "rank": 45
     },
     {
@@ -635,8 +635,8 @@
           "count": 62
         }
       ],
-      "mediaUrl": "",
-      "mediaKind": "image",
+      "mediaUrl": "./assets/game/token-8e1ab108100f.mp4",
+      "mediaKind": "video",
       "rank": 125
     },
     {
@@ -887,7 +887,7 @@
           "count": 43
         }
       ],
-      "mediaUrl": "",
+      "mediaUrl": "./assets/game/token-7846459667a7.png",
       "mediaKind": "image",
       "rank": 254
     },
@@ -907,7 +907,7 @@
           "count": 44
         }
       ],
-      "mediaUrl": "",
+      "mediaUrl": "./assets/game/token-f0dd2134c477.png",
       "mediaKind": "image",
       "rank": 203
     },
@@ -947,7 +947,7 @@
           "count": 42
         }
       ],
-      "mediaUrl": "",
+      "mediaUrl": "./assets/game/token-834c7e0fbe11.jpeg",
       "mediaKind": "image",
       "rank": 230
     }
