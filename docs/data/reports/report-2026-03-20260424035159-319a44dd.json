@@ -8,6 +8,33 @@
     "videoCount": 6,
     "messageCount": 73302
   },
+  "summaryStory": {
+    "issueLabel": "2026.03",
+    "broadcastDayCount": 4,
+    "broadcastDays": [
+      "2026-03-27",
+      "2026-03-29",
+      "2026-03-30",
+      "2026-03-31"
+    ],
+    "videoCount": 6,
+    "messageCount": 73302,
+    "callTerms": [
+      {
+        "label": "곤듀",
+        "count": 923
+      },
+      {
+        "label": "재천",
+        "count": 783
+      }
+    ],
+    "topChatter": {
+      "nickname": "",
+      "anonymousAlias": "쫀득한별빛재첩",
+      "count": 2158
+    }
+  },
   "topWords": [
     {
       "token": "곤듀+곤듀가 외 2개",
@@ -407,5 +434,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-03-20260424035159-8dc86bca.json"
+  "wordSearchFile": "./data/word-search/search-2026-03-20260424035159-319a44dd.json"
 }

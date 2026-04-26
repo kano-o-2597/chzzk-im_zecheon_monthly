@@ -8,6 +8,46 @@
     "videoCount": 19,
     "messageCount": 89857
   },
+  "summaryStory": {
+    "issueLabel": "2026.04",
+    "broadcastDayCount": 17,
+    "broadcastDays": [
+      "2026-04-01",
+      "2026-04-02",
+      "2026-04-05",
+      "2026-04-07",
+      "2026-04-10",
+      "2026-04-11",
+      "2026-04-13",
+      "2026-04-14",
+      "2026-04-15",
+      "2026-04-17",
+      "2026-04-18",
+      "2026-04-19",
+      "2026-04-20",
+      "2026-04-22",
+      "2026-04-24",
+      "2026-04-25",
+      "2026-04-26"
+    ],
+    "videoCount": 19,
+    "messageCount": 89857,
+    "callTerms": [
+      {
+        "label": "곤듀",
+        "count": 2790
+      },
+      {
+        "label": "재천",
+        "count": 597
+      }
+    ],
+    "topChatter": {
+      "nickname": "",
+      "anonymousAlias": "차분한물결재첩",
+      "count": 5361
+    }
+  },
   "topWords": [
     {
       "token": "곤듀+곤듀가 외 2개",
@@ -407,5 +447,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-04-20260426153519-8dc86bca.json"
+  "wordSearchFile": "./data/word-search/search-2026-04-20260426153519-319a44dd.json"
 }
