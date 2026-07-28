@@ -1,5 +1,5 @@
 {
-  "id": "chzzk-merge-log-임재천-2026-07-20260729-025001.json",
+  "id": "chzzk-merge-log-임재천-2026-07-20260729-030122.json",
   "label": "2026-07",
   "title": "임재천 2026-07 채팅 리포트",
   "subtitle": "2026-07-01 ~ 2026-07-29",
@@ -43,7 +43,7 @@
     ],
     "topChatter": {
       "nickname": "",
-      "anonymousAlias": "용감한호두재첩",
+      "anonymousAlias": "차분한달무리재첩",
       "count": 6210,
       "ratio": 7.281297266875374
     }
@@ -431,5 +431,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-07-20260729025001-6e8c79a3.json"
+  "wordSearchFile": "./data/word-search/search-2026-07-20260729030122-6e8c79a3.json"
 }
