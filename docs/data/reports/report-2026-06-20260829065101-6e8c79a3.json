@@ -1,5 +1,5 @@
 {
-  "id": "chzzk-merge-log-임재천-2026-06-20260729-030025.json",
+  "id": "chzzk-merge-log-임재천-2026-06-20260829-065101.json",
   "label": "2026-06",
   "title": "임재천 2026-06 채팅 리포트",
   "subtitle": "2026-06-01 ~ 2026-06-30",
@@ -36,35 +36,27 @@
     "callTerms": [
       {
         "label": "곤듀",
-        "count": 2200
+        "count": 2170
       },
       {
         "label": "재천",
-        "count": 259
+        "count": 66
       }
     ],
     "topChatter": {
       "nickname": "",
-      "anonymousAlias": "든든한호두재첩",
+      "anonymousAlias": "달콤한노을재첩",
       "count": 4091,
       "ratio": 6.245515472573775
     }
   },
   "topWords": [
     {
-      "token": "곤듀+곤듀가 외 2개",
+      "token": "곤듀",
       "displayToken": "곤듀",
-      "tokenTitle": "곤듀+곤듀가+곤듀를+곤듀님",
-      "count": 2200,
-      "ratio": 2.326417528498615,
-      "imageUrl": ""
-    },
-    {
-      "token": "재하+재하재하 외 3개",
-      "displayToken": "재하",
-      "tokenTitle": "재하+재하재하+쟈쟈+쟈쟈쟈+쟈쟈쟈쟈",
-      "count": 640,
-      "ratio": 0.6767760082905061,
+      "tokenTitle": "곤듀",
+      "count": 2170,
+      "ratio": 2.2946936531099973,
       "imageUrl": ""
     },
     {
@@ -73,6 +65,14 @@
       "tokenTitle": "ㅔㅔ",
       "count": 421,
       "ratio": 0.4451917179535986,
+      "imageUrl": ""
+    },
+    {
+      "token": "재하",
+      "displayToken": "재하",
+      "tokenTitle": "재하",
+      "count": 318,
+      "ratio": 0.33627307911934523,
       "imageUrl": ""
     },
     {
@@ -116,14 +116,6 @@
       "imageUrl": ""
     },
     {
-      "token": "재바+재바재바",
-      "displayToken": "재바",
-      "tokenTitle": "재바+재바재바",
-      "count": 178,
-      "ratio": 0.188228327305797,
-      "imageUrl": ""
-    },
-    {
       "token": "포켓몬",
       "displayToken": "포켓몬",
       "tokenTitle": "포켓몬",
@@ -148,9 +140,25 @@
       "imageUrl": ""
     },
     {
+      "token": "재하재하",
+      "displayToken": "재하재하",
+      "tokenTitle": "재하재하",
+      "count": 139,
+      "ratio": 0.1469872893005943,
+      "imageUrl": ""
+    },
+    {
       "token": "시간",
       "displayToken": "시간",
       "tokenTitle": "시간",
+      "count": 133,
+      "ratio": 0.1406425142228708,
+      "imageUrl": ""
+    },
+    {
+      "token": "재바재바",
+      "displayToken": "재바재바",
+      "tokenTitle": "재바재바",
       "count": 133,
       "ratio": 0.1406425142228708,
       "imageUrl": ""
@@ -199,14 +207,6 @@
       "token": "노래",
       "displayToken": "노래",
       "tokenTitle": "노래",
-      "count": 101,
-      "ratio": 0.1068037138083455,
-      "imageUrl": ""
-    },
-    {
-      "token": "노뱅종",
-      "displayToken": "노뱅종",
-      "tokenTitle": "노뱅종",
       "count": 101,
       "ratio": 0.1068037138083455,
       "imageUrl": ""
@@ -389,15 +389,15 @@
           "displayToken": "웃긴데",
           "tokenTitle": "웃긴데",
           "count": 4,
-          "ratio": 25.0,
+          "ratio": 4.17,
           "imageUrl": ""
         },
         {
-          "token": "곤듀+곤듀가 외 2개",
+          "token": "곤듀",
           "displayToken": "곤듀",
-          "tokenTitle": "곤듀+곤듀가+곤듀를+곤듀님",
+          "tokenTitle": "곤듀",
           "count": 3,
-          "ratio": 18.75,
+          "ratio": 3.12,
           "imageUrl": ""
         },
         {
@@ -405,7 +405,7 @@
           "displayToken": "재밌다",
           "tokenTitle": "재밌다",
           "count": 2,
-          "ratio": 12.5,
+          "ratio": 2.08,
           "imageUrl": ""
         }
       ],
@@ -441,5 +441,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-06-20260729030025-6e8c79a3.json"
+  "wordSearchFile": "./data/word-search/search-2026-06-20260829065101-6e8c79a3.json"
 }

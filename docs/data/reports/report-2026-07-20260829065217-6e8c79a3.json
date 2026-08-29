@@ -1,5 +1,5 @@
 {
-  "id": "chzzk-merge-log-임재천-2026-07-20260731-112609.json",
+  "id": "chzzk-merge-log-임재천-2026-07-20260829-065217.json",
   "label": "2026-07",
   "title": "임재천 2026-07 채팅 리포트",
   "subtitle": "2026-07-01 ~ 2026-07-31",
@@ -34,27 +34,27 @@
     "callTerms": [
       {
         "label": "곤듀",
-        "count": 3856
+        "count": 3784
       },
       {
         "label": "재천",
-        "count": 597
+        "count": 154
       }
     ],
     "topChatter": {
       "nickname": "",
-      "anonymousAlias": "푸른노을재첩",
+      "anonymousAlias": "쫀득한모래재첩",
       "count": 6504,
       "ratio": 6.432470923332542
     }
   },
   "topWords": [
     {
-      "token": "곤듀+곤듀가 외 2개",
+      "token": "곤듀",
       "displayToken": "곤듀",
-      "tokenTitle": "곤듀+곤듀가+곤듀를+곤듀님",
-      "count": 3856,
-      "ratio": 2.6753068346596547,
+      "tokenTitle": "곤듀",
+      "count": 3784,
+      "ratio": 2.625352972601694,
       "imageUrl": ""
     },
     {
@@ -63,14 +63,6 @@
       "tokenTitle": "재첩+재첩이+재첩이들+재첩단+재첩국",
       "count": 875,
       "ratio": 0.6070781847321571,
-      "imageUrl": ""
-    },
-    {
-      "token": "재하+재하재하 외 3개",
-      "displayToken": "재하",
-      "tokenTitle": "재하+재하재하+쟈쟈+쟈쟈쟈+쟈쟈쟈쟈",
-      "count": 832,
-      "ratio": 0.5772446282253197,
       "imageUrl": ""
     },
     {
@@ -98,11 +90,19 @@
       "imageUrl": ""
     },
     {
-      "token": "재바+재바재바",
-      "displayToken": "재바",
-      "tokenTitle": "재바+재바재바",
-      "count": 361,
-      "ratio": 0.25046311392949566,
+      "token": "재하",
+      "displayToken": "재하",
+      "tokenTitle": "재하",
+      "count": 345,
+      "ratio": 0.2393622556943934,
+      "imageUrl": ""
+    },
+    {
+      "token": "재바재바",
+      "displayToken": "재바재바",
+      "tokenTitle": "재바재바",
+      "count": 281,
+      "ratio": 0.19495882275398418,
       "imageUrl": ""
     },
     {
@@ -111,6 +111,14 @@
       "tokenTitle": "다이",
       "count": 263,
       "ratio": 0.18247035723949406,
+      "imageUrl": ""
+    },
+    {
+      "token": "재하재하",
+      "displayToken": "재하재하",
+      "tokenTitle": "재하재하",
+      "count": 219,
+      "ratio": 0.15194299709296277,
       "imageUrl": ""
     },
     {
@@ -183,14 +191,6 @@
       "tokenTitle": "투표1",
       "count": 152,
       "ratio": 0.10545815323347185,
-      "imageUrl": ""
-    },
-    {
-      "token": "155+155cm",
-      "displayToken": "155",
-      "tokenTitle": "155+155cm",
-      "count": 145,
-      "ratio": 0.10060152775561461,
       "imageUrl": ""
     },
     {
@@ -387,7 +387,7 @@
           "displayToken": "간암",
           "tokenTitle": "간암",
           "count": 30,
-          "ratio": 29.7,
+          "ratio": 10.34,
           "imageUrl": ""
         },
         {
@@ -395,7 +395,7 @@
           "displayToken": "에이케이사십칠",
           "tokenTitle": "에이케이사십칠",
           "count": 15,
-          "ratio": 14.85,
+          "ratio": 5.17,
           "imageUrl": ""
         },
         {
@@ -403,7 +403,7 @@
           "displayToken": "이카루스",
           "tokenTitle": "이카루스",
           "count": 14,
-          "ratio": 13.86,
+          "ratio": 4.83,
           "imageUrl": ""
         }
       ],
@@ -422,5 +422,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-07-20260731112609-6e8c79a3.json"
+  "wordSearchFile": "./data/word-search/search-2026-07-20260829065217-6e8c79a3.json"
 }
