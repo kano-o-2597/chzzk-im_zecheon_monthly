@@ -67,6 +67,14 @@
       "imageUrl": ""
     },
     {
+      "token": "재하",
+      "displayToken": "재하",
+      "tokenTitle": "재하+재하재하+쟈쟈",
+      "count": 575,
+      "ratio": 0.5450236966824644,
+      "imageUrl": ""
+    },
+    {
       "token": "재첩",
       "displayToken": "재첩",
       "tokenTitle": "재첩+재첩이+재첩이들+재첩단+재첩국",
@@ -83,19 +91,11 @@
       "imageUrl": ""
     },
     {
-      "token": "재하",
-      "displayToken": "재하",
-      "tokenTitle": "재하",
-      "count": 245,
-      "ratio": 0.23222748815165875,
-      "imageUrl": ""
-    },
-    {
-      "token": "재하재하",
-      "displayToken": "재하재하",
-      "tokenTitle": "재하재하",
-      "count": 239,
-      "ratio": 0.22654028436018958,
+      "token": "재바",
+      "displayToken": "재바",
+      "tokenTitle": "재바+재바재바",
+      "count": 227,
+      "ratio": 0.21516587677725119,
       "imageUrl": ""
     },
     {
@@ -104,14 +104,6 @@
       "tokenTitle": "사투리",
       "count": 192,
       "ratio": 0.1819905213270142,
-      "imageUrl": ""
-    },
-    {
-      "token": "재바재바",
-      "displayToken": "재바재바",
-      "tokenTitle": "재바재바",
-      "count": 184,
-      "ratio": 0.17440758293838862,
       "imageUrl": ""
     },
     {
@@ -208,6 +200,14 @@
       "tokenTitle": "촉슈",
       "count": 95,
       "ratio": 0.09004739336492891,
+      "imageUrl": ""
+    },
+    {
+      "token": "좋다",
+      "displayToken": "좋다",
+      "tokenTitle": "좋다",
+      "count": 94,
+      "ratio": 0.0890995260663507,
       "imageUrl": ""
     }
   ],
@@ -448,5 +448,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-08-20260830120817-6e8c79a3.json"
+  "wordSearchFile": "./data/word-search/search-2026-08-20260830120817-4a6aaef5.json"
 }

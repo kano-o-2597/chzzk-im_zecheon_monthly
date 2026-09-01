@@ -60,19 +60,19 @@
       "imageUrl": ""
     },
     {
+      "token": "재하",
+      "displayToken": "재하",
+      "tokenTitle": "재하+재하재하+쟈쟈",
+      "count": 531,
+      "ratio": 0.5615125943785293,
+      "imageUrl": ""
+    },
+    {
       "token": "ㅔㅔ",
       "displayToken": "ㅔㅔ",
       "tokenTitle": "ㅔㅔ",
       "count": 421,
       "ratio": 0.4451917179535986,
-      "imageUrl": ""
-    },
-    {
-      "token": "재하",
-      "displayToken": "재하",
-      "tokenTitle": "재하",
-      "count": 318,
-      "ratio": 0.33627307911934523,
       "imageUrl": ""
     },
     {
@@ -116,6 +116,14 @@
       "imageUrl": ""
     },
     {
+      "token": "재바",
+      "displayToken": "재바",
+      "tokenTitle": "재바+재바재바",
+      "count": 178,
+      "ratio": 0.18822832730579703,
+      "imageUrl": ""
+    },
+    {
       "token": "포켓몬",
       "displayToken": "포켓몬",
       "tokenTitle": "포켓몬",
@@ -140,25 +148,9 @@
       "imageUrl": ""
     },
     {
-      "token": "재하재하",
-      "displayToken": "재하재하",
-      "tokenTitle": "재하재하",
-      "count": 139,
-      "ratio": 0.1469872893005943,
-      "imageUrl": ""
-    },
-    {
       "token": "시간",
       "displayToken": "시간",
       "tokenTitle": "시간",
-      "count": 133,
-      "ratio": 0.1406425142228708,
-      "imageUrl": ""
-    },
-    {
-      "token": "재바재바",
-      "displayToken": "재바재바",
-      "tokenTitle": "재바재바",
       "count": 133,
       "ratio": 0.1406425142228708,
       "imageUrl": ""
@@ -207,6 +199,14 @@
       "token": "노래",
       "displayToken": "노래",
       "tokenTitle": "노래",
+      "count": 101,
+      "ratio": 0.1068037138083455,
+      "imageUrl": ""
+    },
+    {
+      "token": "노뱅종",
+      "displayToken": "노뱅종",
+      "tokenTitle": "노뱅종",
       "count": 101,
       "ratio": 0.1068037138083455,
       "imageUrl": ""
@@ -441,5 +441,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-06-20260829065101-6e8c79a3.json"
+  "wordSearchFile": "./data/word-search/search-2026-06-20260829065101-4a6aaef5.json"
 }

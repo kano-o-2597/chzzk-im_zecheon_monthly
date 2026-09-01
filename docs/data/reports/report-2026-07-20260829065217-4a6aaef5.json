@@ -66,6 +66,14 @@
       "imageUrl": ""
     },
     {
+      "token": "재하",
+      "displayToken": "재하",
+      "tokenTitle": "재하+재하재하+쟈쟈",
+      "count": 692,
+      "ratio": 0.4801121186681746,
+      "imageUrl": ""
+    },
+    {
       "token": "투표",
       "displayToken": "투표",
       "tokenTitle": "투표",
@@ -90,19 +98,11 @@
       "imageUrl": ""
     },
     {
-      "token": "재하",
-      "displayToken": "재하",
-      "tokenTitle": "재하",
-      "count": 345,
-      "ratio": 0.2393622556943934,
-      "imageUrl": ""
-    },
-    {
-      "token": "재바재바",
-      "displayToken": "재바재바",
-      "tokenTitle": "재바재바",
-      "count": 281,
-      "ratio": 0.19495882275398418,
+      "token": "재바",
+      "displayToken": "재바",
+      "tokenTitle": "재바+재바재바",
+      "count": 361,
+      "ratio": 0.2504631139294957,
       "imageUrl": ""
     },
     {
@@ -111,14 +111,6 @@
       "tokenTitle": "다이",
       "count": 263,
       "ratio": 0.18247035723949406,
-      "imageUrl": ""
-    },
-    {
-      "token": "재하재하",
-      "displayToken": "재하재하",
-      "tokenTitle": "재하재하",
-      "count": 219,
-      "ratio": 0.15194299709296277,
       "imageUrl": ""
     },
     {
@@ -207,6 +199,14 @@
       "tokenTitle": "유입",
       "count": 135,
       "ratio": 0.09366349135867567,
+      "imageUrl": ""
+    },
+    {
+      "token": "좋다",
+      "displayToken": "좋다",
+      "tokenTitle": "좋다",
+      "count": 133,
+      "ratio": 0.09227588407928787,
       "imageUrl": ""
     }
   ],
@@ -422,5 +422,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-07-20260829065217-6e8c79a3.json"
+  "wordSearchFile": "./data/word-search/search-2026-07-20260829065217-4a6aaef5.json"
 }

@@ -63,9 +63,9 @@
       "imageUrl": ""
     },
     {
-      "token": "재하+재하재하 외 3개",
+      "token": "재하",
       "displayToken": "재하",
-      "tokenTitle": "재하+재하재하+쟈쟈+쟈쟈쟈+쟈쟈쟈쟈",
+      "tokenTitle": "재하+재하재하+쟈쟈",
       "count": 792,
       "ratio": 0.5151822652408087,
       "imageUrl": ""
@@ -111,7 +111,7 @@
       "imageUrl": ""
     },
     {
-      "token": "재바+재바재바",
+      "token": "재바",
       "displayToken": "재바",
       "tokenTitle": "재바+재바재바",
       "count": 319,
@@ -452,5 +452,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-04-20260430202610-6e8c79a3.json"
+  "wordSearchFile": "./data/word-search/search-2026-04-20260430202610-4a6aaef5.json"
 }

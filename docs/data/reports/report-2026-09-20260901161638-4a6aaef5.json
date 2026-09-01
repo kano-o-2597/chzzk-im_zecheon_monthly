@@ -1,5 +1,5 @@
 {
-  "id": "chzzk-merge-log-임재천-2026-09-20260901-150224.json",
+  "id": "chzzk-merge-log-임재천-2026-09-20260901-161638.json",
   "label": "2026-09",
   "title": "임재천 2026-09 채팅 리포트",
   "subtitle": "2026-09-01 ~ 2026-09-02",
@@ -29,7 +29,7 @@
     ],
     "topChatter": {
       "nickname": "",
-      "anonymousAlias": "은은한물결재첩",
+      "anonymousAlias": "말랑한별빛재첩",
       "count": 171,
       "ratio": 6.053097345132744
     }
@@ -52,6 +52,14 @@
       "imageUrl": ""
     },
     {
+      "token": "재하",
+      "displayToken": "재하",
+      "tokenTitle": "재하+재하재하+쟈쟈",
+      "count": 28,
+      "ratio": 0.8866371120962635,
+      "imageUrl": ""
+    },
+    {
       "token": "임재천",
       "displayToken": "임재천",
       "tokenTitle": "임재천+재천+재천님",
@@ -68,6 +76,14 @@
       "imageUrl": ""
     },
     {
+      "token": "재바",
+      "displayToken": "재바",
+      "tokenTitle": "재바+재바재바",
+      "count": 19,
+      "ratio": 0.6016466117796073,
+      "imageUrl": ""
+    },
+    {
       "token": "저런",
       "displayToken": "저런",
       "tokenTitle": "저런",
@@ -81,14 +97,6 @@
       "tokenTitle": "친구",
       "count": 16,
       "ratio": 0.506649778340722,
-      "imageUrl": ""
-    },
-    {
-      "token": "재하",
-      "displayToken": "재하",
-      "tokenTitle": "재하",
-      "count": 14,
-      "ratio": 0.44331855604813175,
       "imageUrl": ""
     },
     {
@@ -132,25 +140,9 @@
       "imageUrl": ""
     },
     {
-      "token": "재하재하",
-      "displayToken": "재하재하",
-      "tokenTitle": "재하재하",
-      "count": 11,
-      "ratio": 0.3483217226092464,
-      "imageUrl": ""
-    },
-    {
       "token": "ㅔㅔ",
       "displayToken": "ㅔㅔ",
       "tokenTitle": "ㅔㅔ",
-      "count": 10,
-      "ratio": 0.31665611146295125,
-      "imageUrl": ""
-    },
-    {
-      "token": "재바재바",
-      "displayToken": "재바재바",
-      "tokenTitle": "재바재바",
       "count": 10,
       "ratio": 0.31665611146295125,
       "imageUrl": ""
@@ -172,14 +164,6 @@
       "imageUrl": ""
     },
     {
-      "token": "재바",
-      "displayToken": "재바",
-      "tokenTitle": "재바",
-      "count": 9,
-      "ratio": 0.2849905003166561,
-      "imageUrl": ""
-    },
-    {
       "token": "친구들",
       "displayToken": "친구들",
       "tokenTitle": "친구들",
@@ -193,6 +177,22 @@
       "tokenTitle": "확률",
       "count": 9,
       "ratio": 0.2849905003166561,
+      "imageUrl": ""
+    },
+    {
+      "token": "비밀기지",
+      "displayToken": "비밀기지",
+      "tokenTitle": "비밀기지",
+      "count": 8,
+      "ratio": 0.253324889170361,
+      "imageUrl": ""
+    },
+    {
+      "token": "소리",
+      "displayToken": "소리",
+      "tokenTitle": "소리",
+      "count": 8,
+      "ratio": 0.253324889170361,
       "imageUrl": ""
     }
   ],
@@ -433,5 +433,5 @@
       "audioUrl": ""
     }
   ],
-  "wordSearchFile": "./data/word-search/search-2026-09-20260901150224-6e8c79a3.json"
+  "wordSearchFile": "./data/word-search/search-2026-09-20260901161638-4a6aaef5.json"
 }
